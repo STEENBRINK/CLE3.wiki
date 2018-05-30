@@ -1,8 +1,11 @@
 Er moeten in totaal drie minigames worden ontwikkeld, namelijk: 
+
 Zeeslag
 ![Zeeslag image](https://stud.hosted.hr.nl/0953623/wp-content/uploads/2018/05/Zeeslag.png)
+
 Pong
 ![Pong image](https://stud.hosted.hr.nl/0953623/wp-content/uploads/2018/05/Pong.png)
+
 Boter, Kaas & Eieren 
 ![Boter, Kaas & Eieren image](https://stud.hosted.hr.nl/0953623/wp-content/uploads/2018/05/Boter-Kaas-Eieren.png)
 
